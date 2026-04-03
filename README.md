@@ -50,7 +50,7 @@ https://dummyjson.com/products
 
 ## GitHub Repository
 
-(Add your GitHub repository link here)
+https://github.com/MadhumithaMendu/shoppyglobe
 
 ## Author
 
