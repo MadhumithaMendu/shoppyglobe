@@ -1,16 +1,57 @@
-# React + Vite
+# ShoppyGlobe E-commerce Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
 
-Currently, two official plugins are available:
+ShoppyGlobe is a basic e-commerce web application built using React and Redux. It allows users to browse products, view product details, add items to a cart, and place orders.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* Display list of products
+* View product details
+* Add products to cart
+* Increase or decrease product quantity
+* Remove items from cart
+* Checkout page with order placement
+* Automatic redirection after placing order
+* 404 page for invalid routes
+* Lazy loading using React.lazy and Suspense
+* Responsive design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+* React (Vite)
+* React Router DOM
+* Redux Toolkit
+* CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Folder Structure
+
+src/
+├── components/
+├── redux/
+├── hooks/
+├── App.jsx
+├── main.jsx
+
+## API Used
+
+https://dummyjson.com/products
+
+## How to Run the Project
+
+1. Install dependencies:
+   npm install
+
+2. Start the project:
+   npm run dev
+
+3. Open in browser:
+   http://localhost:5173/
+
+## GitHub Repository
+
+(Add your GitHub repository link here)
+
+## Author
+
+Madhumitha
